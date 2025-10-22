@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "729702387083",
+    "project_id": "demoswipeit",
+    "storage_bucket": "demoswipeit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729702387083:android:94af4ee16239d614c4b38e",
+        "android_client_info": {
+          "package_name": "com.praveen1173.DemoSwipeit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "729702387083-15cmh02v2icjsl0077bjgu9aa7fvjbeh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.praveen1173.DemoSwipeit",
+            "certificate_hash": "724c07e82aed17666ef1ed3f5a51657c9172e007"
+          }
+        },
+        {
+          "client_id": "729702387083-e5jvnhpnqaqah1tm1a5e4kdp0sm05m4r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.praveen1173.DemoSwipeit",
+            "certificate_hash": "094cc3da734553017ff2917049858cd81ff98982"
+          }
+        },
+        {
+          "client_id": "729702387083-3n0ns5sho829t6th6lgv2b77ofq4f75k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKSkDV4qoA709ufPX9K1xxTH27XYJQD5I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "729702387083-3n0ns5sho829t6th6lgv2b77ofq4f75k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
